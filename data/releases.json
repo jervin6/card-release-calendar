@@ -5767,62 +5767,6 @@
     ]
   },
   {
-    "id": "at-10-00-am-cst-2026-topps-royalty-wwe-sports",
-    "title": "at 10:00 AM CST 2026 Topps Royalty WWE",
-    "startsAt": "2026-12-04T09:00:00-08:00",
-    "endsAt": "2026-12-04T10:00:00-08:00",
-    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "CONFIRMED",
-    "sourceName": "Topps",
-    "sourceUrl": "https://www.topps.com/pages/topps-royalty-wwe",
-    "sourceId": "topps-official",
-    "sourcePriority": 100,
-    "tags": [
-      "Sports cards",
-      "WWE"
-    ],
-    "category": "sports",
-    "sport": "WWE",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "topps-official",
-        "name": "Topps",
-        "url": "https://www.topps.com/pages/topps-royalty-wwe",
-        "priority": 100
-      }
-    ]
-  },
-  {
-    "id": "at-11-00-am-cst-2026-bowman-u-signature-football-sports",
-    "title": "at 11:00 AM CST 2026 Bowman U Signature Football",
-    "startsAt": "2026-12-04T09:00:00-08:00",
-    "endsAt": "2026-12-04T10:00:00-08:00",
-    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "CONFIRMED",
-    "sourceName": "Topps",
-    "sourceUrl": "https://www.topps.com/pages/2026-bowman-u-signature-football",
-    "sourceId": "topps-official",
-    "sourcePriority": 100,
-    "tags": [
-      "Sports cards",
-      "Football"
-    ],
-    "category": "sports",
-    "sport": "Football",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "topps-official",
-        "name": "Topps",
-        "url": "https://www.topps.com/pages/2026-bowman-u-signature-football",
-        "priority": 100
-      }
-    ]
-  },
-  {
     "id": "2026-bowman-university-signature-football-sports",
     "title": "2026 Bowman University Signature Football",
     "startsAt": "2026-12-04T09:00:00-08:00",
@@ -5844,50 +5788,9 @@
     "managedBy": "release-sync",
     "sources": [
       {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-bowman-university-signature-football",
-        "priority": 70
-      },
-      {
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-bowman-university-signature-football-hobby-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
-    "id": "2026-topps-royalty-wwe-wrestling-sports",
-    "title": "2026 Topps Royalty WWE Wrestling",
-    "startsAt": "2026-12-04T09:00:00-08:00",
-    "endsAt": "2026-12-04T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-royalty-wwe-wrestling-hobby-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "WWE"
-    ],
-    "category": "sports",
-    "sport": "WWE",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-royalty-wwe",
-        "priority": 70
-      },
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-royalty-wwe-wrestling-hobby-box",
         "priority": 70
       }
     ]
@@ -6009,6 +5912,68 @@
     ]
   },
   {
+    "id": "2026-topps-royalty-wwe-sports",
+    "title": "2026 Topps Royalty WWE",
+    "startsAt": "2026-12-04T16:00:00.000Z",
+    "endsAt": "2026-12-04T17:00:00.000Z",
+    "notes": "Official drop time from Topps.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Topps",
+    "sourceUrl": "https://www.topps.com/pages/topps-royalty-wwe",
+    "sourceId": "topps-official",
+    "sourcePriority": 100,
+    "tags": [
+      "Sports cards",
+      "WWE"
+    ],
+    "category": "sports",
+    "sport": "WWE",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "topps-official",
+        "name": "Topps",
+        "url": "https://www.topps.com/pages/topps-royalty-wwe",
+        "priority": 100
+      },
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-royalty-wwe-wrestling-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-bowman-u-signature-football-sports",
+    "title": "2026 Bowman U Signature Football",
+    "startsAt": "2026-12-04T17:00:00.000Z",
+    "endsAt": "2026-12-04T18:00:00.000Z",
+    "notes": "Official drop time from Topps.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Topps",
+    "sourceUrl": "https://www.topps.com/pages/2026-bowman-u-signature-football",
+    "sourceId": "topps-official",
+    "sourcePriority": 100,
+    "tags": [
+      "Sports cards",
+      "Football"
+    ],
+    "category": "sports",
+    "sport": "Football",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "topps-official",
+        "name": "Topps",
+        "url": "https://www.topps.com/pages/2026-bowman-u-signature-football",
+        "priority": 100
+      }
+    ]
+  },
+  {
     "id": "2026-topps-t205-baseball-sports",
     "title": "2026 Topps T205 Baseball",
     "startsAt": "2026-12-07T09:00:00-08:00",
@@ -6095,12 +6060,6 @@
         "name": "Topps",
         "url": "https://www.topps.com/pages/topps-chrome-baseball-update-series",
         "priority": 100
-      },
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-chrome-update-series-baseball-checklist",
-        "priority": 70
       },
       {
         "id": "waxstat",
@@ -6201,97 +6160,6 @@
     ]
   },
   {
-    "id": "2025-26-topps-merlin-uefa-club-competitions-soccer-sports",
-    "title": "2025/26 Topps Merlin UEFA Club Competitions Soccer",
-    "startsAt": "2026-12-10T09:00:00-08:00",
-    "endsAt": "2026-12-10T10:00:00-08:00",
-    "notes": "Release date from Hobby Monitor. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "Hobby Monitor",
-    "sourceUrl": "https://www.hobbymonitor.com/release/2025-26-topps-merlin-uefa-club-competitions-soccer",
-    "sourceId": "hobby-monitor",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Soccer"
-    ],
-    "category": "sports",
-    "sport": "Soccer",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2025-26-topps-merlin-uefa-club-competitions-soccer",
-        "priority": 70
-      }
-    ]
-  },
-  {
-    "id": "2026-27-topps-nba-hoops-basketball-sports",
-    "title": "2026/27 Topps NBA Hoops Basketball",
-    "startsAt": "2026-12-10T09:00:00-08:00",
-    "endsAt": "2026-12-10T10:00:00-08:00",
-    "notes": "Release date from Hobby Monitor. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "Hobby Monitor",
-    "sourceUrl": "https://www.hobbymonitor.com/release/2026-27-topps-nba-hoops-basketball",
-    "sourceId": "hobby-monitor",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Basketball"
-    ],
-    "category": "sports",
-    "sport": "Basketball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-27-topps-nba-hoops-basketball",
-        "priority": 70
-      }
-    ]
-  },
-  {
-    "id": "2026-topps-carbon-formula-1-racing-sports",
-    "title": "2026 Topps Carbon Formula 1 Racing",
-    "startsAt": "2026-12-10T09:00:00-08:00",
-    "endsAt": "2026-12-10T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-carbon-formula-1-racing-hobby-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Formula 1"
-    ],
-    "category": "sports",
-    "sport": "Formula 1",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-carbon-formula-1-racing",
-        "priority": 70
-      },
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-carbon-formula-1-racing-hobby-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2025-26-topps-uefa-champions-league-merlin-soccer-sports",
     "title": "2025-26 Topps UEFA Champions League Merlin Soccer",
     "startsAt": "2026-12-10T09:00:00-08:00",
@@ -6345,6 +6213,91 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2025-26-topps-uefa-champions-league-merlin-chrome-soccer-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-carbon-formula-1-racing-sports",
+    "title": "2026 Topps Carbon Formula 1 Racing",
+    "startsAt": "2026-12-10T09:00:00-08:00",
+    "endsAt": "2026-12-10T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-carbon-formula-1-racing-hobby-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Formula 1"
+    ],
+    "category": "sports",
+    "sport": "Formula 1",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-carbon-formula-1-racing-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2025-26-topps-merlin-uefa-club-competitions-soccer-sports",
+    "title": "2025/26 Topps Merlin UEFA Club Competitions Soccer",
+    "startsAt": "2026-12-10T09:00:00-08:00",
+    "endsAt": "2026-12-10T10:00:00-08:00",
+    "notes": "Release date from Hobby Monitor. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "Hobby Monitor",
+    "sourceUrl": "https://www.hobbymonitor.com/release/2025-26-topps-merlin-uefa-club-competitions-soccer",
+    "sourceId": "hobby-monitor",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "hobby-monitor",
+        "name": "Hobby Monitor",
+        "url": "https://www.hobbymonitor.com/release/2025-26-topps-merlin-uefa-club-competitions-soccer",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-27-topps-nba-hoops-basketball-sports",
+    "title": "2026/27 Topps NBA Hoops Basketball",
+    "startsAt": "2026-12-10T09:00:00-08:00",
+    "endsAt": "2026-12-10T10:00:00-08:00",
+    "notes": "Release date from Hobby Monitor. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "Hobby Monitor",
+    "sourceUrl": "https://www.hobbymonitor.com/release/2026-27-topps-nba-hoops-basketball",
+    "sourceId": "hobby-monitor",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Basketball"
+    ],
+    "category": "sports",
+    "sport": "Basketball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "hobby-monitor",
+        "name": "Hobby Monitor",
+        "url": "https://www.hobbymonitor.com/release/2026-27-topps-nba-hoops-basketball",
         "priority": 70
       }
     ]
@@ -6447,46 +6400,6 @@
     ]
   },
   {
-    "id": "2026-topps-black-and-white-baseball-sports",
-    "title": "2026 Topps Black and White Baseball",
-    "startsAt": "2026-12-16T09:00:00-08:00",
-    "endsAt": "2026-12-16T10:00:00-08:00",
-    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "CONFIRMED",
-    "sourceName": "Topps",
-    "sourceUrl": "https://www.topps.com/pages/topps-black-and-white-baseball",
-    "sourceId": "topps-official",
-    "sourcePriority": 100,
-    "tags": [
-      "Sports cards",
-      "Baseball"
-    ],
-    "category": "sports",
-    "sport": "Baseball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "topps-official",
-        "name": "Topps",
-        "url": "https://www.topps.com/pages/topps-black-and-white-baseball",
-        "priority": 100
-      },
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-black-and-white-baseball",
-        "priority": 70
-      },
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-black-and-white-baseball-hobby-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2026-topps-chrome-football-sports",
     "title": "2026 Topps Chrome® Football",
     "startsAt": "2026-12-16T09:00:00-08:00",
@@ -6516,6 +6429,69 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-mega-pack",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-black-and-white-baseball-sports",
+    "title": "2026 Topps Black and White Baseball",
+    "startsAt": "2026-12-16T09:00:00-08:00",
+    "endsAt": "2026-12-16T10:00:00-08:00",
+    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Topps",
+    "sourceUrl": "https://www.topps.com/pages/topps-black-and-white-baseball",
+    "sourceId": "topps-official",
+    "sourcePriority": 100,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "topps-official",
+        "name": "Topps",
+        "url": "https://www.topps.com/pages/topps-black-and-white-baseball",
+        "priority": 100
+      },
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-black-and-white-baseball-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-black-and-white-baseball-hobby-lite-sports",
+    "title": "2026 Topps Black and White Baseball Hobby Lite",
+    "startsAt": "2026-12-16T09:00:00-08:00",
+    "endsAt": "2026-12-16T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-and-white-baseball-hobby-lite-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-black-and-white-baseball-hobby-lite-box",
         "priority": 70
       }
     ]
@@ -6605,35 +6581,6 @@
     ]
   },
   {
-    "id": "2026-topps-black-and-white-baseball-hobby-lite-sports",
-    "title": "2026 Topps Black and White Baseball Hobby Lite",
-    "startsAt": "2026-12-16T09:00:00-08:00",
-    "endsAt": "2026-12-16T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-and-white-baseball-hobby-lite-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Baseball"
-    ],
-    "category": "sports",
-    "sport": "Baseball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-black-and-white-baseball-hobby-lite-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2026-topps-stadium-club-football-sports",
     "title": "2026 Topps Stadium Club Football",
     "startsAt": "2026-12-17T09:00:00-08:00",
@@ -6660,44 +6607,10 @@
         "priority": 100
       },
       {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-stadium-club-football",
-        "priority": 70
-      },
-      {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-stadium-club-football-mega-box",
+        "url": "https://www.waxstat.com/boxes/2026-topps-stadium-club-football-mega-pack",
         "priority": 70
-      }
-    ]
-  },
-  {
-    "id": "2026-topps-composite-formula-1-sports",
-    "title": "2026 Topps Composite Formula 1®",
-    "startsAt": "2026-12-17T09:00:00-08:00",
-    "endsAt": "2026-12-17T10:00:00-08:00",
-    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "CONFIRMED",
-    "sourceName": "Topps",
-    "sourceUrl": "https://www.topps.com/pages/topps-composite-formula-1",
-    "sourceId": "topps-official",
-    "sourcePriority": 100,
-    "tags": [
-      "Sports cards",
-      "Formula 1"
-    ],
-    "category": "sports",
-    "sport": "Formula 1",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "topps-official",
-        "name": "Topps",
-        "url": "https://www.topps.com/pages/topps-composite-formula-1",
-        "priority": 100
       }
     ]
   },
@@ -6784,12 +6697,6 @@
         "priority": 100
       },
       {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-chrome-marvel-studios",
-        "priority": 70
-      },
-      {
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-marvel-studios-chrome-value-pack",
@@ -6846,16 +6753,44 @@
     "managedBy": "release-sync",
     "sources": [
       {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-black-white-mls-checklist",
-        "priority": 70
-      },
-      {
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
         "priority": 70
+      },
+      {
+        "id": "hobby-monitor",
+        "name": "Hobby Monitor",
+        "url": "https://www.hobbymonitor.com/release/2026-topps-black-white-mls-checklist",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-composite-formula-1-sports",
+    "title": "2026 Topps Composite Formula 1®",
+    "startsAt": "2026-12-29T09:00:00-08:00",
+    "endsAt": "2026-12-29T10:00:00-08:00",
+    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Topps",
+    "sourceUrl": "https://www.topps.com/pages/topps-composite-formula-1",
+    "sourceId": "topps-official",
+    "sourcePriority": 100,
+    "tags": [
+      "Sports cards",
+      "Formula 1"
+    ],
+    "category": "sports",
+    "sport": "Formula 1",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "topps-official",
+        "name": "Topps",
+        "url": "https://www.topps.com/pages/topps-composite-formula-1",
+        "priority": 100
       }
     ]
   },
@@ -6880,12 +6815,6 @@
     "sport": "Formula 1",
     "managedBy": "release-sync",
     "sources": [
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-composite-formula-1-racing",
-        "priority": 70
-      },
       {
         "id": "waxstat",
         "name": "waxstat.com",
@@ -6919,12 +6848,6 @@
         "name": "Topps",
         "url": "https://www.topps.com/pages/topps-triumphant-tennis",
         "priority": 100
-      },
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-triumphant-tennis",
-        "priority": 70
       },
       {
         "id": "waxstat",
@@ -7271,12 +7194,6 @@
     "managedBy": "release-sync",
     "sources": [
       {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2027-pokemon-mega-evolution-flowing-fists",
-        "priority": 70
-      },
-      {
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/pokemon-mega-evolution-flowing-fists-3-pack-blister-pack-24-pack-box",
@@ -7314,34 +7231,6 @@
     ]
   },
   {
-    "id": "2027-disney-lorcana-into-the-inkdark-tcg",
-    "title": "2027 Disney Lorcana: Into the Inkdark",
-    "startsAt": "2027-02-12T09:00:00-08:00",
-    "endsAt": "2027-02-12T10:00:00-08:00",
-    "notes": "Release date from Hobby Monitor. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "Hobby Monitor",
-    "sourceUrl": "https://www.hobbymonitor.com/release/2027-disney-lorcana-into-the-inkdark",
-    "sourceId": "hobby-monitor",
-    "sourcePriority": 70,
-    "tags": [
-      "TCG",
-      "Disney Lorcana"
-    ],
-    "category": "tcg",
-    "game": "Disney Lorcana",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2027-disney-lorcana-into-the-inkdark",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "pokemon-mega-rayquaza-ex-premium-tournament-tcg",
     "title": "Pokemon Mega Rayquaza ex Premium Tournament",
     "startsAt": "2027-02-12T09:00:00-08:00",
@@ -7366,6 +7255,34 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/pokemon-mega-rayquaza-ex-premium-tournament-collection-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2027-disney-lorcana-into-the-inkdark-tcg",
+    "title": "2027 Disney Lorcana: Into the Inkdark",
+    "startsAt": "2027-02-12T09:00:00-08:00",
+    "endsAt": "2027-02-12T10:00:00-08:00",
+    "notes": "Release date from Hobby Monitor. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "Hobby Monitor",
+    "sourceUrl": "https://www.hobbymonitor.com/release/2027-disney-lorcana-into-the-inkdark",
+    "sourceId": "hobby-monitor",
+    "sourcePriority": 70,
+    "tags": [
+      "TCG",
+      "Disney Lorcana"
+    ],
+    "category": "tcg",
+    "game": "Disney Lorcana",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "hobby-monitor",
+        "name": "Hobby Monitor",
+        "url": "https://www.hobbymonitor.com/release/2027-disney-lorcana-into-the-inkdark",
         "priority": 70
       }
     ]
@@ -7627,6 +7544,34 @@
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-27-topps-cosmic-chrome-basketball-hobby-box",
         "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "kamigawa-titanbreach-tcg",
+    "title": "Kamigawa: Titanbreach",
+    "startsAt": "2027-06-04T09:00:00-07:00",
+    "endsAt": "2027-06-04T10:00:00-07:00",
+    "notes": "Release date from Magic: The Gathering. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Magic: The Gathering",
+    "sourceUrl": "https://magic.wizards.com/en/products/kamigawa-titanbreach",
+    "sourceId": "magic-official",
+    "sourcePriority": 100,
+    "tags": [
+      "TCG",
+      "Magic: The Gathering"
+    ],
+    "category": "tcg",
+    "game": "Magic: The Gathering",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "magic-official",
+        "name": "Magic: The Gathering",
+        "url": "https://magic.wizards.com/en/products/kamigawa-titanbreach",
+        "priority": 100
       }
     ]
   },
@@ -8758,6 +8703,34 @@
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/one-piece-trading-card-game-learn-together-luffy-zoro-nami-starter-deck-set-lt-01",
         "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "zhalfir-tcg",
+    "title": "Zhalfir",
+    "startsAt": "2027-10-01T09:00:00-07:00",
+    "endsAt": "2027-10-01T10:00:00-07:00",
+    "notes": "Release date from Magic: The Gathering. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Magic: The Gathering",
+    "sourceUrl": "https://magic.wizards.com/en/products/zhalfir",
+    "sourceId": "magic-official",
+    "sourcePriority": 100,
+    "tags": [
+      "TCG",
+      "Magic: The Gathering"
+    ],
+    "category": "tcg",
+    "game": "Magic: The Gathering",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "magic-official",
+        "name": "Magic: The Gathering",
+        "url": "https://magic.wizards.com/en/products/zhalfir",
+        "priority": 100
       }
     ]
   }
