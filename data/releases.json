@@ -5974,6 +5974,35 @@
     ]
   },
   {
+    "id": "2026-topps-museum-collection-wbc-world-baseball-classic-baseball-sports",
+    "title": "2026 Topps Museum Collection WBC World Baseball Classic Baseball",
+    "startsAt": "2026-12-07T09:00:00-08:00",
+    "endsAt": "2026-12-07T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-world-baseball-classic-baseball-hobby-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-world-baseball-classic-baseball-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
     "id": "2026-topps-t205-baseball-sports",
     "title": "2026 Topps T205 Baseball",
     "startsAt": "2026-12-07T09:00:00-08:00",
@@ -6064,51 +6093,24 @@
       {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-jumbo-pack",
+        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-breaker-s-delight-box",
         "priority": 70
       }
     ]
   },
   {
-    "id": "2026-topps-carbon-formula-1-sports",
-    "title": "2026 Topps Carbon Formula 1®",
+    "id": "2025-26-topps-chrome-merlin-uefa-club-competitions-soccer-sports",
+    "title": "2025-26 Topps Chrome Merlin UEFA Club Competitions Soccer",
     "startsAt": "2026-12-10T09:00:00-08:00",
     "endsAt": "2026-12-10T10:00:00-08:00",
-    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
     "location": "Online",
-    "status": "CONFIRMED",
-    "sourceName": "Topps",
-    "sourceUrl": "https://www.topps.com/pages/topps-carbon-formula-1",
-    "sourceId": "topps-official",
-    "sourcePriority": 100,
-    "tags": [
-      "Sports cards",
-      "Formula 1"
-    ],
-    "category": "sports",
-    "sport": "Formula 1",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "topps-official",
-        "name": "Topps",
-        "url": "https://www.topps.com/pages/topps-carbon-formula-1",
-        "priority": 100
-      }
-    ]
-  },
-  {
-    "id": "topps-merlin-uefa-club-competitions-2025-26-sports",
-    "title": "Topps Merlin UEFA Club Competitions 2025/26",
-    "startsAt": "2026-12-10T09:00:00-08:00",
-    "endsAt": "2026-12-10T10:00:00-08:00",
-    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "CONFIRMED",
-    "sourceName": "Topps",
-    "sourceUrl": "https://www.topps.com/pages/topps-ucc-merlin",
-    "sourceId": "topps-official",
-    "sourcePriority": 100,
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2025-26-topps-chrome-merlin-uefa-club-competitions-soccer-hobby-pack",
+    "sourceCalendarUrl": "https://www.waxstat.com/2025-26-topps-cards-release-calendar",
+    "sourceId": "waxstat:2025-26-topps-cards-release-calendar",
+    "sourcePriority": 70,
     "tags": [
       "Sports cards",
       "Soccer"
@@ -6118,43 +6120,9 @@
     "managedBy": "release-sync",
     "sources": [
       {
-        "id": "topps-official",
-        "name": "Topps",
-        "url": "https://www.topps.com/pages/topps-ucc-merlin",
-        "priority": 100
-      }
-    ]
-  },
-  {
-    "id": "2026-27-topps-hoops-basketball-sports",
-    "title": "2026–27 Topps Hoops Basketball",
-    "startsAt": "2026-12-10T09:00:00-08:00",
-    "endsAt": "2026-12-10T10:00:00-08:00",
-    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "CONFIRMED",
-    "sourceName": "Topps",
-    "sourceUrl": "https://www.topps.com/pages/topps-hoops-basketball",
-    "sourceId": "topps-official",
-    "sourcePriority": 100,
-    "tags": [
-      "Sports cards",
-      "Basketball"
-    ],
-    "category": "sports",
-    "sport": "Basketball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "topps-official",
-        "name": "Topps",
-        "url": "https://www.topps.com/pages/topps-hoops-basketball",
-        "priority": 100
-      },
-      {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-27-topps-hoops-basketball-mega-pack",
+        "url": "https://www.waxstat.com/boxes/2025-26-topps-chrome-merlin-uefa-club-competitions-soccer-hobby-pack",
         "priority": 70
       }
     ]
@@ -6243,6 +6211,96 @@
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-carbon-formula-1-racing-hobby-box",
         "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-27-topps-hoops-basketball-sports",
+    "title": "2026–27 Topps Hoops Basketball",
+    "startsAt": "2026-12-10T09:00:00-08:00",
+    "endsAt": "2026-12-10T10:00:00-08:00",
+    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Topps",
+    "sourceUrl": "https://www.topps.com/pages/topps-hoops-basketball",
+    "sourceId": "topps-official",
+    "sourcePriority": 100,
+    "tags": [
+      "Sports cards",
+      "Basketball"
+    ],
+    "category": "sports",
+    "sport": "Basketball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "topps-official",
+        "name": "Topps",
+        "url": "https://www.topps.com/pages/topps-hoops-basketball",
+        "priority": 100
+      },
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-27-topps-hoops-basketball-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-carbon-formula-1-sports",
+    "title": "2026 Topps Carbon Formula 1®",
+    "startsAt": "2026-12-10T09:00:00-08:00",
+    "endsAt": "2026-12-10T10:00:00-08:00",
+    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Topps",
+    "sourceUrl": "https://www.topps.com/pages/topps-carbon-formula-1",
+    "sourceId": "topps-official",
+    "sourcePriority": 100,
+    "tags": [
+      "Sports cards",
+      "Formula 1"
+    ],
+    "category": "sports",
+    "sport": "Formula 1",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "topps-official",
+        "name": "Topps",
+        "url": "https://www.topps.com/pages/topps-carbon-formula-1",
+        "priority": 100
+      }
+    ]
+  },
+  {
+    "id": "topps-merlin-uefa-club-competitions-2025-26-sports",
+    "title": "Topps Merlin UEFA Club Competitions 2025/26",
+    "startsAt": "2026-12-10T09:00:00-08:00",
+    "endsAt": "2026-12-10T10:00:00-08:00",
+    "notes": "Release date from Topps. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "CONFIRMED",
+    "sourceName": "Topps",
+    "sourceUrl": "https://www.topps.com/pages/topps-ucc-merlin",
+    "sourceId": "topps-official",
+    "sourcePriority": 100,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "topps-official",
+        "name": "Topps",
+        "url": "https://www.topps.com/pages/topps-ucc-merlin",
+        "priority": 100
       }
     ]
   },
@@ -6360,7 +6418,7 @@
       {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-stadium-club-baseball-mega-box",
+        "url": "https://www.waxstat.com/boxes/2026-topps-stadium-club-baseball-hobby-compact-box",
         "priority": 70
       }
     ]
@@ -6394,7 +6452,7 @@
       {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-bowman-draft-baseball-super-jumbo-box",
+        "url": "https://www.waxstat.com/boxes/2026-bowman-draft-baseball-breaker-s-delight-box",
         "priority": 70
       }
     ]
@@ -6428,7 +6486,7 @@
       {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-mega-pack",
+        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-football-mega-box",
         "priority": 70
       }
     ]
@@ -6609,7 +6667,7 @@
       {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-stadium-club-football-mega-pack",
+        "url": "https://www.waxstat.com/boxes/2026-topps-stadium-club-football-hobby-box",
         "priority": 70
       }
     ]
@@ -6699,7 +6757,7 @@
       {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-marvel-studios-chrome-value-pack",
+        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-marvel-studios-delight-box",
         "priority": 70
       }
     ]
@@ -6767,6 +6825,35 @@
     ]
   },
   {
+    "id": "2026-topps-composite-formula-1-racing-sports",
+    "title": "2026 Topps Composite Formula 1 Racing",
+    "startsAt": "2026-12-29T09:00:00-08:00",
+    "endsAt": "2026-12-29T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-composite-formula-1-racing-hobby-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Formula 1"
+    ],
+    "category": "sports",
+    "sport": "Formula 1",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-composite-formula-1-racing-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
     "id": "2026-topps-composite-formula-1-sports",
     "title": "2026 Topps Composite Formula 1®",
     "startsAt": "2026-12-29T09:00:00-08:00",
@@ -6795,30 +6882,30 @@
     ]
   },
   {
-    "id": "2026-topps-composite-formula-1-racing-sports",
-    "title": "2026 Topps Composite Formula 1 Racing",
-    "startsAt": "2026-12-29T09:00:00-08:00",
-    "endsAt": "2026-12-29T10:00:00-08:00",
+    "id": "2026-topps-star-wars-masterwork-tcg",
+    "title": "2026 Topps Star Wars Masterwork",
+    "startsAt": "2026-12-30T09:00:00-08:00",
+    "endsAt": "2026-12-30T10:00:00-08:00",
     "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
     "location": "Online",
     "status": "TENTATIVE",
     "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-composite-formula-1-racing-hobby-box",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-star-wars-masterwork-hobby-box",
     "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
     "sourceId": "waxstat:2026-topps-cards-release-calendar",
     "sourcePriority": 70,
     "tags": [
-      "Sports cards",
-      "Formula 1"
+      "TCG",
+      "Star Wars"
     ],
-    "category": "sports",
-    "sport": "Formula 1",
+    "category": "tcg",
+    "game": "Star Wars",
     "managedBy": "release-sync",
     "sources": [
       {
         "id": "waxstat",
         "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-composite-formula-1-racing-hobby-box",
+        "url": "https://www.waxstat.com/boxes/2026-topps-star-wars-masterwork-hobby-box",
         "priority": 70
       }
     ]
@@ -7116,35 +7203,6 @@
     ]
   },
   {
-    "id": "2026-topps-wwe-universe-sports",
-    "title": "2026 Topps WWE Universe",
-    "startsAt": "2027-01-30T09:00:00-08:00",
-    "endsAt": "2027-01-30T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-wwe-universe-value-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "WWE"
-    ],
-    "category": "sports",
-    "sport": "WWE",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-wwe-universe-value-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "nauctis-the-sunken-realm-tcg",
     "title": "Nauctis: The Sunken Realm",
     "startsAt": "2027-02-05T09:00:00-08:00",
@@ -7173,35 +7231,6 @@
     ]
   },
   {
-    "id": "pokemon-mega-evolution-flowing-fists-tcg",
-    "title": "Pokemon Mega Evolution Flowing Fists",
-    "startsAt": "2027-02-06T09:00:00-08:00",
-    "endsAt": "2027-02-06T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/pokemon-mega-evolution-flowing-fists-3-pack-blister-pack-24-pack-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-pokemon-cards-release-calendar",
-    "sourceId": "waxstat:2026-pokemon-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "TCG",
-      "Pokemon"
-    ],
-    "category": "tcg",
-    "game": "Pokemon",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/pokemon-mega-evolution-flowing-fists-3-pack-blister-pack-24-pack-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "pokemon-mega-evolution-flowing-fists-checklane-tcg",
     "title": "Pokemon Mega Evolution Flowing Fists Checklane",
     "startsAt": "2027-02-06T09:00:00-08:00",
@@ -7226,6 +7255,35 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/pokemon-mega-evolution-flowing-fists-checklane-blister-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "pokemon-mega-evolution-flowing-fists-tcg",
+    "title": "Pokemon Mega Evolution Flowing Fists",
+    "startsAt": "2027-02-06T09:00:00-08:00",
+    "endsAt": "2027-02-06T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/pokemon-mega-evolution-flowing-fists-3-pack-blister-pack-24-pack-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-pokemon-cards-release-calendar",
+    "sourceId": "waxstat:2026-pokemon-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "TCG",
+      "Pokemon"
+    ],
+    "category": "tcg",
+    "game": "Pokemon",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/pokemon-mega-evolution-flowing-fists-3-pack-blister-pack-24-pack-box",
         "priority": 70
       }
     ]
@@ -7576,6 +7634,35 @@
     ]
   },
   {
+    "id": "2025-topps-stadium-club-baseball-sports",
+    "title": "2025 Topps Stadium Club Baseball",
+    "startsAt": "2027-06-30T09:00:00-07:00",
+    "endsAt": "2027-06-30T10:00:00-07:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2025-topps-stadium-club-baseball-hobby-compact-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2025-topps-cards-release-calendar",
+    "sourceId": "waxstat:2025-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2025-topps-stadium-club-baseball-hobby-compact-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
     "id": "2025-topps-triple-threads-baseball-sports",
     "title": "2025 Topps Triple Threads Baseball",
     "startsAt": "2027-06-30T09:00:00-07:00",
@@ -7658,6 +7745,35 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2025-26-bowman-university-s-best-basketball-breaker-s-delight-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2025-26-topps-chrome-marvel-studios-tcg",
+    "title": "2025-26 Topps Chrome Marvel Studios",
+    "startsAt": "2027-06-30T09:00:00-07:00",
+    "endsAt": "2027-06-30T10:00:00-07:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2025-26-topps-chrome-marvel-studios-hobby-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2025-26-topps-cards-release-calendar",
+    "sourceId": "waxstat:2025-26-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "TCG",
+      "Marvel"
+    ],
+    "category": "tcg",
+    "game": "Marvel",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2025-26-topps-chrome-marvel-studios-hobby-box",
         "priority": 70
       }
     ]
