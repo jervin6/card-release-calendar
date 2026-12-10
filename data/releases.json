@@ -6986,6 +6986,64 @@
     ]
   },
   {
+    "id": "2026-topps-museum-collection-wbc-baseball-sports",
+    "title": "2026 Topps Museum Collection WBC Baseball",
+    "startsAt": "2027-01-06T09:00:00-08:00",
+    "endsAt": "2027-01-06T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-baseball-hobby-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-baseball-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2027-topps-nfl-x-nba-official-collectors-kit-sports",
+    "title": "2027 Topps NFL x NBA Official Collectors Kit",
+    "startsAt": "2027-01-07T09:00:00-08:00",
+    "endsAt": "2027-01-07T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2027-topps-nfl-x-nba-official-collectors-kit",
+    "sourceCalendarUrl": "https://www.waxstat.com/2027-topps-cards-release-calendar",
+    "sourceId": "waxstat:2027-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Basketball"
+    ],
+    "category": "sports",
+    "sport": "Basketball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2027-topps-nfl-x-nba-official-collectors-kit",
+        "priority": 70
+      }
+    ]
+  },
+  {
     "id": "2026-27-panini-donruss-elite-road-to-women-s-world-cup-soccer-sports",
     "title": "2026/27 Panini Donruss Elite Road To Women's World Cup Soccer",
     "startsAt": "2027-01-08T09:00:00-08:00",
@@ -8021,6 +8079,35 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-pro-debut-baseball-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-chrome-update-series-baseball-sports",
+    "title": "2026 Topps Chrome Update Series Baseball",
+    "startsAt": "2027-06-30T09:00:00-07:00",
+    "endsAt": "2027-06-30T10:00:00-07:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-jumbo-pack",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-breaker-s-delight-box",
         "priority": 70
       }
     ]

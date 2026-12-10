@@ -3153,6 +3153,39 @@ TRANSP:TRANSPARENT
 URL:https://www.hobbymonitor.com/release/2026-panini-prizm-football
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-topps-museum-collection-wbc-baseball-sports@card-release-calendar
+DTSTAMP:20261208T183140Z
+DTSTART:20270106T170000Z
+DTEND:20270106T180000Z
+SUMMARY:2026 Topps Museum Collection WBC Baseball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-museum-collection-wbc-baseball-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-baseball
+ -hobby-box
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-topps-nfl-x-nba-official-collectors-kit-sports@card-release-calend
+ ar
+DTSTAMP:20261208T183140Z
+DTSTART:20270107T170000Z
+DTEND:20270107T180000Z
+SUMMARY:2027 Topps NFL x NBA Official Collectors Kit
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2027-topps-nfl-x-nba-official-collectors-kit
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2027-topps-nfl-x-nba-official-collectors-
+ kit
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-27-panini-donruss-elite-road-to-women-s-world-cup-soccer-sports@ca
  rd-release-calendar
 DTSTAMP:20261208T183140Z
@@ -3494,6 +3527,24 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-topps-pro-debut-baseball-jumbo-8-box
  -case
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-chrome-update-series-baseball-sports@card-release-calendar
+DTSTAMP:20261208T183140Z
+DTSTART:20270630T160000Z
+DTEND:20270630T170000Z
+SUMMARY:2026 Topps Chrome Update Series Baseball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-chrome-update-series-baseball-jumbo-pack\nAlso sour
+ ced from: waxstat.com - https://www.waxstat.com/boxes/2026-topps-chrome-upd
+ ate-series-baseball-breaker-s-delight-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-
+ jumbo-pack
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-bowman-chrome-baseball-hta-sports@card-release-calendar
