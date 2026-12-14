@@ -3976,6 +3976,21 @@ URL:https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-baseball
  -hobby-box
 END:VEVENT
 BEGIN:VEVENT
+UID:2025-26-topps-arctic-basketball-sports@card-release-calendar
+DTSTAMP:20261211T151034Z
+DTSTART:20270107T170000Z
+DTEND:20270107T180000Z
+SUMMARY:2025-26 Topps Arctic Basketball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2025-26-topps-arctic-basketball-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2025-26-topps-arctic-basketball-hobby-box
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-topps-nfl-x-nba-official-collectors-kit-sports@card-release-calend
  ar
 DTSTAMP:20261211T151034Z
@@ -4307,6 +4322,21 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-27-topps-cosmic-chrome-basketball-ho
  bby-box
+END:VEVENT
+BEGIN:VEVENT
+UID:kamigawa-titanbreach-tcg@card-release-calendar
+DTSTAMP:20261211T151034Z
+DTSTART:20270604T160000Z
+DTEND:20270604T170000Z
+SUMMARY:Kamigawa: Titanbreach
+DESCRIPTION:Release date from Magic: The Gathering. Time is a 9:00 AM PT pl
+ aceholder\; verify the exact drop time before release.\nDrop link: https://
+ magic.wizards.com/en/products/kamigawa-titanbreach
+STATUS:CONFIRMED
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://magic.wizards.com/en/products/kamigawa-titanbreach
 END:VEVENT
 BEGIN:VEVENT
 UID:2025-topps-stadium-club-baseball-sports@card-release-calendar
@@ -5027,5 +5057,20 @@ CATEGORIES:TCG
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/one-piece-trading-card-game-learn-togethe
  r-luffy-zoro-nami-starter-deck-set-lt-01
+END:VEVENT
+BEGIN:VEVENT
+UID:zhalfir-tcg@card-release-calendar
+DTSTAMP:20261211T151034Z
+DTSTART:20271001T160000Z
+DTEND:20271001T170000Z
+SUMMARY:Zhalfir
+DESCRIPTION:Release date from Magic: The Gathering. Time is a 9:00 AM PT pl
+ aceholder\; verify the exact drop time before release.\nDrop link: https://
+ magic.wizards.com/en/products/zhalfir
+STATUS:CONFIRMED
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://magic.wizards.com/en/products/zhalfir
 END:VEVENT
 END:VCALENDAR
