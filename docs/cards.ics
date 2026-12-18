@@ -3850,6 +3850,22 @@ URL:https://www.waxstat.com/boxes/2026-topps-black-and-white-baseball-hobby
  -lite-box
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-topps-stadium-club-football-sports@card-release-calendar
+DTSTAMP:20261217T131005Z
+DTSTART:20261223T170000Z
+DTEND:20261223T180000Z
+SUMMARY:2026 Topps Stadium Club Football
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-stadium-club-football-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-stadium-club-football-hobby-bo
+ x
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-panini-flawless-fifa-world-cup-soccer-sports@card-release-calendar
 DTSTAMP:20261217T131005Z
 DTSTART:20261223T170000Z
