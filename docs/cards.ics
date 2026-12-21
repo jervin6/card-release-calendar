@@ -4058,6 +4058,37 @@ URL:https://www.hobbymonitor.com/release/2026-27-panini-donruss-elite-road-
  to-womens-world-cup-soccer
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-bowman-draft-baseball-sports@card-release-calendar
+DTSTAMP:20261219T212137Z
+DTSTART:20270113T170000Z
+DTEND:20270113T180000Z
+SUMMARY:2026 Bowman Draft Baseball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-bowman-draft-baseball-delight-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-bowman-draft-baseball-delight-box
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-stadium-club-baseball-sports@card-release-calendar
+DTSTAMP:20261219T212137Z
+DTSTART:20270113T170000Z
+DTEND:20270113T180000Z
+SUMMARY:2026 Topps Stadium Club Baseball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-stadium-club-baseball-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-stadium-club-baseball-hobby-bo
+ x
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-stadium-club-football-members-only-sports@card-release-calen
  dar
 DTSTAMP:20261219T212137Z
@@ -4088,6 +4119,22 @@ LOCATION:Online
 CATEGORIES:TCG
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2027-pokemon-valentine-s-day-box
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-26-topps-royalty-basketball-sports@card-release-calendar
+DTSTAMP:20261219T212137Z
+DTSTART:20270119T170000Z
+DTEND:20270119T180000Z
+SUMMARY:2025-26 Topps Royalty Basketball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2025-26-topps-royalty-basketball-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2025-26-topps-royalty-basketball-hobby-bo
+ x
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-stadium-club-baseball-members-only-sports@card-release-calen
@@ -4524,38 +4571,6 @@ URL:https://www.waxstat.com/boxes/2025-26-topps-nbl-chrome-basketball-hobby
  -box
 END:VEVENT
 BEGIN:VEVENT
-UID:2025-26-topps-royalty-basketball-sports@card-release-calendar
-DTSTAMP:20261219T212137Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2025-26 Topps Royalty Basketball
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2025-26-topps-royalty-basketball-hobby-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2025-26-topps-royalty-basketball-hobby-bo
- x
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-topps-stadium-club-baseball-sports@card-release-calendar
-DTSTAMP:20261219T212137Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2026 Topps Stadium Club Baseball
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2026-topps-stadium-club-baseball-hobby-compact-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2026-topps-stadium-club-baseball-hobby-co
- mpact-box
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-topps-series-1-baseball-sports@card-release-calendar
 DTSTAMP:20261219T212137Z
 DTSTART:20270630T160000Z
@@ -4684,22 +4699,6 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-bowman-chrome-baseball-hta-choice-bo
  x
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-bowman-draft-baseball-sports@card-release-calendar
-DTSTAMP:20261219T212137Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2026 Bowman Draft Baseball
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2026-bowman-draft-baseball-breaker-s-delight-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2026-bowman-draft-baseball-breaker-s-deli
- ght-box
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-bowman-draft-baseball-hta-sports@card-release-calendar
