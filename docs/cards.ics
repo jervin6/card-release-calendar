@@ -3882,24 +3882,6 @@ URL:https://www.hobbymonitor.com/release/2026-panini-flawless-fifa-world-cu
  p-soccer-checklist
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-topps-black-and-white-mls-sports@card-release-calendar
-DTSTAMP:20261221T152831Z
-DTSTART:20261228T170000Z
-DTEND:20261228T180000Z
-SUMMARY:2026 Topps Black & White MLS
-DESCRIPTION:Release date from Hobby Monitor. Time is a 9:00 AM PT placehold
- er\; verify the exact drop time before release.\nDrop link: https://www.hob
- bymonitor.com/release/2026-topps-black-white-mls-checklist\nAlso sourced fr
- om: waxstat.com - https://www.waxstat.com/boxes/2026-topps-black-white-mls-
- soccer-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.hobbymonitor.com/release/2026-topps-black-white-mls-checkli
- st
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-topps-composite-formula-1-racing-sports@card-release-calendar
 DTSTAMP:20261221T152831Z
 DTSTART:20261229T170000Z
@@ -3946,6 +3928,22 @@ TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-topps-star-wars-masterwork-hobby-box
 END:VEVENT
 BEGIN:VEVENT
+UID:2025-26-topps-true-soccer-bundesliga-sports@card-release-calendar
+DTSTAMP:20261221T152831Z
+DTSTART:20261230T170000Z
+DTEND:20261230T180000Z
+SUMMARY:2025-26 Topps True Soccer Bundesliga
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2025-26-topps-true-soccer-bundesliga-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2025-26-topps-true-soccer-bundesliga-hobb
+ y-box
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-triumphant-tennis-sports@card-release-calendar
 DTSTAMP:20261221T152831Z
 DTSTART:20261230T170000Z
@@ -3990,6 +3988,26 @@ LOCATION:Online
 CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.hobbymonitor.com/release/2026-panini-prizm-football
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-museum-collection-wbc-world-baseball-classic-baseball-sports
+ @card-release-calendar
+DTSTAMP:20261221T152831Z
+DTSTART:20270106T170000Z
+DTEND:20270106T180000Z
+SUMMARY:2026 Topps Museum Collection WBC World Baseball Classic Baseball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-museum-collection-wbc-world-baseball-classic-baseba
+ ll-hobby-8-box-case\nAlso sourced from: waxstat.com - https://www.waxstat.c
+ om/boxes/2026-topps-museum-collection-wbc-world-baseball-classic-baseball-h
+ obby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-world-ba
+ seball-classic-baseball-hobby-8-box-case
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-museum-collection-wbc-baseball-sports@card-release-calendar
@@ -4056,6 +4074,40 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.hobbymonitor.com/release/2026-27-panini-donruss-elite-road-
  to-womens-world-cup-soccer
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-black-and-white-mls-major-league-soccer-sports@card-release-
+ calendar
+DTSTAMP:20261221T152831Z
+DTSTART:20270111T170000Z
+DTEND:20270111T180000Z
+SUMMARY:2026 Topps Black and White MLS Major League Soccer
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-black-and-white-mls-major-league-soccer-hobby-pack
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-black-and-white-mls-major-leag
+ ue-soccer-hobby-pack
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-black-and-white-mls-soccer-sports@card-release-calendar
+DTSTAMP:20261221T152831Z
+DTSTART:20270111T170000Z
+DTEND:20270111T180000Z
+SUMMARY:2026 Topps Black & White MLS Soccer
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-black-white-mls-soccer-box\nAlso sourced from: Hobb
+ y Monitor - https://www.hobbymonitor.com/release/2026-topps-black-white-mls
+ -checklist
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-bowman-draft-baseball-sports@card-release-calendar
@@ -4402,6 +4454,22 @@ LOCATION:Online
 CATEGORIES:TCG
 TRANSP:TRANSPARENT
 URL:https://magic.wizards.com/en/products/marvel/marvel-darkhold-destiny
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-27-topps-fc-soccer-chelsea-team-set-sports@card-release-calendar
+DTSTAMP:20261221T152831Z
+DTSTART:20270430T160000Z
+DTEND:20270430T170000Z
+SUMMARY:2026-27 Topps FC Soccer Chelsea Team Set
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-27-topps-fc-soccer-chelsea-team-set-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-27-topps-fc-soccer-chelsea-team-set-
+ box
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-27-topps-cosmic-chrome-basketball-sports@card-release-calendar

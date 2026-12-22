@@ -6863,40 +6863,6 @@
     ]
   },
   {
-    "id": "2026-topps-black-and-white-mls-sports",
-    "title": "2026 Topps Black & White MLS",
-    "startsAt": "2026-12-28T09:00:00-08:00",
-    "endsAt": "2026-12-28T10:00:00-08:00",
-    "notes": "Release date from Hobby Monitor. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "Hobby Monitor",
-    "sourceUrl": "https://www.hobbymonitor.com/release/2026-topps-black-white-mls-checklist",
-    "sourceId": "hobby-monitor",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Soccer"
-    ],
-    "category": "sports",
-    "sport": "Soccer",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
-        "priority": 70
-      },
-      {
-        "id": "hobby-monitor",
-        "name": "Hobby Monitor",
-        "url": "https://www.hobbymonitor.com/release/2026-topps-black-white-mls-checklist",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2026-topps-composite-formula-1-racing-sports",
     "title": "2026 Topps Composite Formula 1 Racing",
     "startsAt": "2026-12-29T09:00:00-08:00",
@@ -6978,6 +6944,35 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-star-wars-masterwork-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2025-26-topps-true-soccer-bundesliga-sports",
+    "title": "2025-26 Topps True Soccer Bundesliga",
+    "startsAt": "2026-12-30T09:00:00-08:00",
+    "endsAt": "2026-12-30T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2025-26-topps-true-soccer-bundesliga-hobby-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2025-26-topps-cards-release-calendar",
+    "sourceId": "waxstat:2025-26-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2025-26-topps-true-soccer-bundesliga-hobby-box",
         "priority": 70
       }
     ]
@@ -7068,6 +7063,35 @@
         "id": "hobby-monitor",
         "name": "Hobby Monitor",
         "url": "https://www.hobbymonitor.com/release/2026-panini-prizm-football",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-museum-collection-wbc-world-baseball-classic-baseball-sports",
+    "title": "2026 Topps Museum Collection WBC World Baseball Classic Baseball",
+    "startsAt": "2027-01-06T09:00:00-08:00",
+    "endsAt": "2027-01-06T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-world-baseball-classic-baseball-hobby-8-box-case",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-world-baseball-classic-baseball-hobby-box",
         "priority": 70
       }
     ]
@@ -7183,6 +7207,70 @@
         "id": "hobby-monitor",
         "name": "Hobby Monitor",
         "url": "https://www.hobbymonitor.com/release/2026-27-panini-donruss-elite-road-to-womens-world-cup-soccer",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-black-and-white-mls-major-league-soccer-sports",
+    "title": "2026 Topps Black and White MLS Major League Soccer",
+    "startsAt": "2027-01-11T09:00:00-08:00",
+    "endsAt": "2027-01-11T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-and-white-mls-major-league-soccer-hobby-pack",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-black-and-white-mls-major-league-soccer-hobby-pack",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-black-and-white-mls-soccer-sports",
+    "title": "2026 Topps Black & White MLS Soccer",
+    "startsAt": "2027-01-11T09:00:00-08:00",
+    "endsAt": "2027-01-11T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
+        "priority": 70
+      },
+      {
+        "id": "hobby-monitor",
+        "name": "Hobby Monitor",
+        "url": "https://www.hobbymonitor.com/release/2026-topps-black-white-mls-checklist",
         "priority": 70
       }
     ]
@@ -7819,6 +7907,35 @@
         "name": "Magic: The Gathering",
         "url": "https://magic.wizards.com/en/products/marvel/marvel-darkhold-destiny",
         "priority": 100
+      }
+    ]
+  },
+  {
+    "id": "2026-27-topps-fc-soccer-chelsea-team-set-sports",
+    "title": "2026-27 Topps FC Soccer Chelsea Team Set",
+    "startsAt": "2027-04-30T09:00:00-07:00",
+    "endsAt": "2027-04-30T10:00:00-07:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-27-topps-fc-soccer-chelsea-team-set-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-27-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-27-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-27-topps-fc-soccer-chelsea-team-set-box",
+        "priority": 70
       }
     ]
   },
