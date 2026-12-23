@@ -4187,6 +4187,22 @@ URL:https://www.waxstat.com/boxes/2025-26-topps-royalty-basketball-hobby-bo
  x
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-topps-finest-football-sports@card-release-calendar
+DTSTAMP:20261222T231011Z
+DTSTART:20270122T170000Z
+DTEND:20270122T180000Z
+SUMMARY:2026 Topps Finest Football
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-finest-football-breaker-s-delight-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-finest-football-breaker-s-deli
+ ght-box
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-stadium-club-baseball-members-only-sports@card-release-calen
  dar
 DTSTAMP:20261222T231011Z
@@ -4944,22 +4960,6 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-topps-diamond-icons-baseball-hobby-b
  ox
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-topps-finest-football-sports@card-release-calendar
-DTSTAMP:20261222T231011Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2026 Topps Finest Football
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2026-topps-finest-football-breaker-s-delight-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2026-topps-finest-football-breaker-s-deli
- ght-box
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-heritage-high-number-baseball-sports@card-release-calendar
