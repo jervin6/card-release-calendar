@@ -3218,6 +3218,21 @@ URL:https://www.waxstat.com/boxes/2026-topps-museum-collection-wbc-world-ba
  seball-classic-baseball-hobby-8-box-case
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-topps-stadium-club-football-sports@card-release-calendar
+DTSTAMP:20261223T135253Z
+DTSTART:20270106T170000Z
+DTEND:20270106T180000Z
+SUMMARY:2026 Topps Stadium Club Football
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-stadium-club-football-mega-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-stadium-club-football-mega-box
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-museum-collection-wbc-baseball-sports@card-release-calendar
 DTSTAMP:20261223T135253Z
 DTSTART:20270106T170000Z
