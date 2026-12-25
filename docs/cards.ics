@@ -4281,6 +4281,25 @@ URL:https://www.waxstat.com/boxes/yu-gi-oh-immortal-phoenix-core-booster-bo
  x
 END:VEVENT
 BEGIN:VEVENT
+UID:one-piece-trading-card-game-illustration-box-vol-tcg@card-release-calen
+ dar
+DTSTAMP:20261224T135640Z
+DTSTART:20270131T170000Z
+DTEND:20270131T180000Z
+SUMMARY:One Piece Trading Card Game Illustration Box Vol.
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/one-piece-trading-card-game-illustration-box-vol-9-collection\
+ nAlso sourced from: waxstat.com - https://www.waxstat.com/boxes/one-piece-i
+ llustration-box-vol-7
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/one-piece-trading-card-game-illustration-
+ box-vol-9-collection
+END:VEVENT
+BEGIN:VEVENT
 UID:nauctis-the-sunken-realm-tcg@card-release-calendar
 DTSTAMP:20261224T135640Z
 DTSTART:20270205T170000Z
