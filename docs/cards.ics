@@ -3928,22 +3928,6 @@ TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-topps-star-wars-masterwork-hobby-box
 END:VEVENT
 BEGIN:VEVENT
-UID:2025-26-topps-true-soccer-bundesliga-sports@card-release-calendar
-DTSTAMP:20261225T135133Z
-DTSTART:20261230T170000Z
-DTEND:20261230T180000Z
-SUMMARY:2025-26 Topps True Soccer Bundesliga
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2025-26-topps-true-soccer-bundesliga-hobby-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2025-26-topps-true-soccer-bundesliga-hobb
- y-box
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-topps-triumphant-tennis-sports@card-release-calendar
 DTSTAMP:20261225T135133Z
 DTSTART:20261230T170000Z
@@ -4426,6 +4410,53 @@ LOCATION:Online
 CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-27-topps-finest-basketball-hobby-box
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-2027-stacking-tcg@card-release-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270306T170000Z
+DTEND:20270306T180000Z
+SUMMARY:Pokemon 2027 Stacking
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/pokemon-2027-stacking-tin-6-tin-case
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/pokemon-2027-stacking-tin-6-tin-case
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-mega-lucario-z-ex-premium-tcg@card-release-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270306T170000Z
+DTEND:20270306T180000Z
+SUMMARY:Pokemon Mega Lucario Z ex Premium
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/pokemon-mega-lucario-z-ex-premium-collection-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/pokemon-mega-lucario-z-ex-premium-collect
+ ion-box
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-wonderful-waters-tcg@card-release-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270306T170000Z
+DTEND:20270306T180000Z
+SUMMARY:Pokemon Wonderful Waters
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/pokemon-wonderful-waters-mini-tin-10-tin-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/pokemon-wonderful-waters-mini-tin-10-tin-
+ box
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-bowman-s-best-baseball-sports@card-release-calendar
@@ -4947,23 +4978,6 @@ TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-topps-big-league-baseball-hobby-box
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-topps-chrome-update-series-baseball-sapphire-edition-sports@card-r
- elease-calendar
-DTSTAMP:20261225T135133Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2026 Topps Chrome Update Series Baseball Sapphire Edition
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-
- sapphire-edition-box
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-topps-cosmic-chrome-football-sports@card-release-calendar
 DTSTAMP:20261225T135133Z
 DTSTART:20270630T160000Z
@@ -5185,6 +5199,23 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-27-topps-uefa-club-competitions-socc
  er-value-box
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-chrome-update-series-baseball-sapphire-edition-sports@card-r
+ elease-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270706T160000Z
+DTEND:20270706T170000Z
+SUMMARY:2026 Topps Chrome Update Series Baseball Sapphire Edition
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-
+ sapphire-edition-box
 END:VEVENT
 BEGIN:VEVENT
 UID:2025-26-topps-inception-uefa-club-competitions-soccer-sports@card-relea

@@ -6949,35 +6949,6 @@
     ]
   },
   {
-    "id": "2025-26-topps-true-soccer-bundesliga-sports",
-    "title": "2025-26 Topps True Soccer Bundesliga",
-    "startsAt": "2026-12-30T09:00:00-08:00",
-    "endsAt": "2026-12-30T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2025-26-topps-true-soccer-bundesliga-hobby-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2025-26-topps-cards-release-calendar",
-    "sourceId": "waxstat:2025-26-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Soccer"
-    ],
-    "category": "sports",
-    "sport": "Soccer",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2025-26-topps-true-soccer-bundesliga-hobby-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2026-topps-triumphant-tennis-sports",
     "title": "2026 Topps Triumphant Tennis",
     "startsAt": "2026-12-30T09:00:00-08:00",
@@ -7843,6 +7814,93 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-27-topps-finest-basketball-hobby-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "pokemon-2027-stacking-tcg",
+    "title": "Pokemon 2027 Stacking",
+    "startsAt": "2027-03-06T09:00:00-08:00",
+    "endsAt": "2027-03-06T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/pokemon-2027-stacking-tin-6-tin-case",
+    "sourceCalendarUrl": "https://www.waxstat.com/2027-pokemon-cards-release-calendar",
+    "sourceId": "waxstat:2027-pokemon-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "TCG",
+      "Pokemon"
+    ],
+    "category": "tcg",
+    "game": "Pokemon",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/pokemon-2027-stacking-tin-6-tin-case",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "pokemon-mega-lucario-z-ex-premium-tcg",
+    "title": "Pokemon Mega Lucario Z ex Premium",
+    "startsAt": "2027-03-06T09:00:00-08:00",
+    "endsAt": "2027-03-06T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/pokemon-mega-lucario-z-ex-premium-collection-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2027-pokemon-cards-release-calendar",
+    "sourceId": "waxstat:2027-pokemon-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "TCG",
+      "Pokemon"
+    ],
+    "category": "tcg",
+    "game": "Pokemon",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/pokemon-mega-lucario-z-ex-premium-collection-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "pokemon-wonderful-waters-tcg",
+    "title": "Pokemon Wonderful Waters",
+    "startsAt": "2027-03-06T09:00:00-08:00",
+    "endsAt": "2027-03-06T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/pokemon-wonderful-waters-mini-tin-10-tin-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2027-pokemon-cards-release-calendar",
+    "sourceId": "waxstat:2027-pokemon-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "TCG",
+      "Pokemon"
+    ],
+    "category": "tcg",
+    "game": "Pokemon",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/pokemon-wonderful-waters-mini-tin-10-tin-box",
         "priority": 70
       }
     ]
@@ -8775,35 +8833,6 @@
     ]
   },
   {
-    "id": "2026-topps-chrome-update-series-baseball-sapphire-edition-sports",
-    "title": "2026 Topps Chrome Update Series Baseball Sapphire Edition",
-    "startsAt": "2027-06-30T09:00:00-07:00",
-    "endsAt": "2027-06-30T10:00:00-07:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Baseball"
-    ],
-    "category": "sports",
-    "sport": "Baseball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2026-topps-cosmic-chrome-football-sports",
     "title": "2026 Topps Cosmic Chrome Football",
     "startsAt": "2027-06-30T09:00:00-07:00",
@@ -9205,6 +9234,35 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-27-topps-uefa-club-competitions-soccer-value-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-chrome-update-series-baseball-sapphire-edition-sports",
+    "title": "2026 Topps Chrome Update Series Baseball Sapphire Edition",
+    "startsAt": "2027-07-06T09:00:00-07:00",
+    "endsAt": "2027-07-06T10:00:00-07:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Baseball"
+    ],
+    "category": "sports",
+    "sport": "Baseball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box",
         "priority": 70
       }
     ]

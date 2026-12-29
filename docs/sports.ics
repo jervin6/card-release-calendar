@@ -3136,22 +3136,6 @@ TRANSP:TRANSPARENT
 URL:https://www.topps.com/pages/topps-composite-formula-1
 END:VEVENT
 BEGIN:VEVENT
-UID:2025-26-topps-true-soccer-bundesliga-sports@card-release-calendar
-DTSTAMP:20261225T135133Z
-DTSTART:20261230T170000Z
-DTEND:20261230T180000Z
-SUMMARY:2025-26 Topps True Soccer Bundesliga
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2025-26-topps-true-soccer-bundesliga-hobby-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2025-26-topps-true-soccer-bundesliga-hobb
- y-box
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-topps-triumphant-tennis-sports@card-release-calendar
 DTSTAMP:20261225T135133Z
 DTSTART:20261230T170000Z
@@ -3900,23 +3884,6 @@ TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-topps-big-league-baseball-hobby-box
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-topps-chrome-update-series-baseball-sapphire-edition-sports@card-r
- elease-calendar
-DTSTAMP:20261225T135133Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2026 Topps Chrome Update Series Baseball Sapphire Edition
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-
- sapphire-edition-box
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-topps-cosmic-chrome-football-sports@card-release-calendar
 DTSTAMP:20261225T135133Z
 DTSTART:20270630T160000Z
@@ -4138,6 +4105,23 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-27-topps-uefa-club-competitions-socc
  er-value-box
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-chrome-update-series-baseball-sapphire-edition-sports@card-r
+ elease-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270706T160000Z
+DTEND:20270706T170000Z
+SUMMARY:2026 Topps Chrome Update Series Baseball Sapphire Edition
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-chrome-update-series-baseball-sapphire-edition-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-chrome-update-series-baseball-
+ sapphire-edition-box
 END:VEVENT
 BEGIN:VEVENT
 UID:2025-26-topps-inception-uefa-club-competitions-soccer-sports@card-relea

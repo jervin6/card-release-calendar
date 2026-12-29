@@ -993,6 +993,53 @@ TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/yu-gi-oh-hero-force-structure-deck-box
 END:VEVENT
 BEGIN:VEVENT
+UID:pokemon-2027-stacking-tcg@card-release-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270306T170000Z
+DTEND:20270306T180000Z
+SUMMARY:Pokemon 2027 Stacking
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/pokemon-2027-stacking-tin-6-tin-case
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/pokemon-2027-stacking-tin-6-tin-case
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-mega-lucario-z-ex-premium-tcg@card-release-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270306T170000Z
+DTEND:20270306T180000Z
+SUMMARY:Pokemon Mega Lucario Z ex Premium
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/pokemon-mega-lucario-z-ex-premium-collection-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/pokemon-mega-lucario-z-ex-premium-collect
+ ion-box
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-wonderful-waters-tcg@card-release-calendar
+DTSTAMP:20261225T135133Z
+DTSTART:20270306T170000Z
+DTEND:20270306T180000Z
+SUMMARY:Pokemon Wonderful Waters
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/pokemon-wonderful-waters-mini-tin-10-tin-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:TCG
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/pokemon-wonderful-waters-mini-tin-10-tin-
+ box
+END:VEVENT
+BEGIN:VEVENT
 UID:yu-gi-oh-maze-of-machines-tcg@card-release-calendar
 DTSTAMP:20261225T135133Z
 DTSTART:20270319T160000Z
