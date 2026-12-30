@@ -4219,6 +4219,21 @@ URL:https://www.waxstat.com/boxes/2026-topps-finest-football-breaker-s-deli
  ght-box
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-topps-royalty-baseball-sports@card-release-calendar
+DTSTAMP:20261229T195948Z
+DTSTART:20270126T170000Z
+DTEND:20270126T180000Z
+SUMMARY:2026 Topps Royalty Baseball
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-royalty-baseball-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-royalty-baseball-hobby-box
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-topps-stadium-club-baseball-members-only-sports@card-release-calen
  dar
 DTSTAMP:20261229T195948Z
@@ -4234,6 +4249,22 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-topps-stadium-club-baseball-members-
  only-box
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-topps-dynasty-formula-1-racing-sports@card-release-calendar
+DTSTAMP:20261229T195948Z
+DTSTART:20270129T170000Z
+DTEND:20270129T180000Z
+SUMMARY:2026 Topps Dynasty Formula 1 Racing
+DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
+ \; verify the exact drop time before release.\nDrop link: https://www.waxst
+ at.com/boxes/2026-topps-dynasty-formula-1-racing-hobby-box
+STATUS:TENTATIVE
+LOCATION:Online
+CATEGORIES:SPORTS CARDS
+TRANSP:TRANSPARENT
+URL:https://www.waxstat.com/boxes/2026-topps-dynasty-formula-1-racing-hobby
+ -box
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-pokemon-day-tcg@card-release-calendar
