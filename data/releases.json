@@ -7241,64 +7241,6 @@
     ]
   },
   {
-    "id": "2026-topps-black-and-white-mls-major-league-soccer-sports",
-    "title": "2026 Topps Black and White MLS Major League Soccer",
-    "startsAt": "2027-01-11T09:00:00-08:00",
-    "endsAt": "2027-01-11T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-and-white-mls-major-league-soccer-hobby-pack",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Soccer"
-    ],
-    "category": "sports",
-    "sport": "Soccer",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-black-and-white-mls-major-league-soccer-hobby-pack",
-        "priority": 70
-      }
-    ]
-  },
-  {
-    "id": "2026-topps-black-and-white-mls-soccer-sports",
-    "title": "2026 Topps Black & White MLS Soccer",
-    "startsAt": "2027-01-11T09:00:00-08:00",
-    "endsAt": "2027-01-11T10:00:00-08:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Soccer"
-    ],
-    "category": "sports",
-    "sport": "Soccer",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2026-bowman-draft-baseball-sports",
     "title": "2026 Bowman Draft Baseball",
     "startsAt": "2027-01-13T09:00:00-08:00",
@@ -7502,6 +7444,64 @@
     ]
   },
   {
+    "id": "2026-topps-black-and-white-mls-major-league-soccer-sports",
+    "title": "2026 Topps Black and White MLS Major League Soccer",
+    "startsAt": "2027-01-27T09:00:00-08:00",
+    "endsAt": "2027-01-27T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-and-white-mls-major-league-soccer-hobby-pack",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-black-and-white-mls-major-league-soccer-hobby-pack",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-topps-black-and-white-mls-soccer-sports",
+    "title": "2026 Topps Black & White MLS Soccer",
+    "startsAt": "2027-01-27T09:00:00-08:00",
+    "endsAt": "2027-01-27T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Soccer"
+    ],
+    "category": "sports",
+    "sport": "Soccer",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-topps-black-white-mls-soccer-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
     "id": "2026-topps-stadium-club-baseball-members-only-sports",
     "title": "2026 Topps Stadium Club Baseball Members Only",
     "startsAt": "2027-01-27T09:00:00-08:00",
@@ -7526,6 +7526,35 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-stadium-club-baseball-members-only-box",
+        "priority": 70
+      }
+    ]
+  },
+  {
+    "id": "2026-27-topps-chrome-basketball-sports",
+    "title": "2026-27 Topps Chrome Basketball",
+    "startsAt": "2027-01-28T09:00:00-08:00",
+    "endsAt": "2027-01-28T10:00:00-08:00",
+    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
+    "location": "Online",
+    "status": "TENTATIVE",
+    "sourceName": "waxstat.com",
+    "sourceUrl": "https://www.waxstat.com/boxes/2026-27-topps-chrome-basketball-delight-box",
+    "sourceCalendarUrl": "https://www.waxstat.com/2026-27-topps-cards-release-calendar",
+    "sourceId": "waxstat:2026-27-topps-cards-release-calendar",
+    "sourcePriority": 70,
+    "tags": [
+      "Sports cards",
+      "Basketball"
+    ],
+    "category": "sports",
+    "sport": "Basketball",
+    "managedBy": "release-sync",
+    "sources": [
+      {
+        "id": "waxstat",
+        "name": "waxstat.com",
+        "url": "https://www.waxstat.com/boxes/2026-27-topps-chrome-basketball-delight-box",
         "priority": 70
       }
     ]
@@ -9234,35 +9263,6 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-topps-triple-threads-baseball-hobby-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
-    "id": "2026-27-topps-chrome-basketball-sports",
-    "title": "2026-27 Topps Chrome Basketball",
-    "startsAt": "2027-06-30T09:00:00-07:00",
-    "endsAt": "2027-06-30T10:00:00-07:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-27-topps-chrome-basketball-breaker-s-delight-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-27-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-27-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Basketball"
-    ],
-    "category": "sports",
-    "sport": "Basketball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-27-topps-chrome-basketball-breaker-s-delight-box",
         "priority": 70
       }
     ]
