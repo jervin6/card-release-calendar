@@ -8485,35 +8485,6 @@
     ]
   },
   {
-    "id": "2026-topps-series-1-baseball-sports",
-    "title": "2026 Topps Series 1 Baseball",
-    "startsAt": "2027-06-30T09:00:00-07:00",
-    "endsAt": "2027-06-30T10:00:00-07:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-series-1-baseball-retail-box",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Baseball"
-    ],
-    "category": "sports",
-    "sport": "Baseball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-series-1-baseball-retail-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
     "id": "2026-bowman-baseball-sports",
     "title": "2026 Bowman Baseball",
     "startsAt": "2027-06-30T09:00:00-07:00",
@@ -8596,35 +8567,6 @@
         "id": "waxstat",
         "name": "waxstat.com",
         "url": "https://www.waxstat.com/boxes/2026-bowman-s-best-university-football-breaker-s-delight-box",
-        "priority": 70
-      }
-    ]
-  },
-  {
-    "id": "2026-topps-pro-debut-baseball-sports",
-    "title": "2026 Topps Pro Debut Baseball",
-    "startsAt": "2027-06-30T09:00:00-07:00",
-    "endsAt": "2027-06-30T10:00:00-07:00",
-    "notes": "Release date from waxstat.com. Time is a 9:00 AM PT placeholder; verify the exact drop time before release.",
-    "location": "Online",
-    "status": "TENTATIVE",
-    "sourceName": "waxstat.com",
-    "sourceUrl": "https://www.waxstat.com/boxes/2026-topps-pro-debut-baseball-jumbo-8-box-case",
-    "sourceCalendarUrl": "https://www.waxstat.com/2026-topps-cards-release-calendar",
-    "sourceId": "waxstat:2026-topps-cards-release-calendar",
-    "sourcePriority": 70,
-    "tags": [
-      "Sports cards",
-      "Baseball"
-    ],
-    "category": "sports",
-    "sport": "Baseball",
-    "managedBy": "release-sync",
-    "sources": [
-      {
-        "id": "waxstat",
-        "name": "waxstat.com",
-        "url": "https://www.waxstat.com/boxes/2026-topps-pro-debut-baseball-hobby-box",
         "priority": 70
       }
     ]

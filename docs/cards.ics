@@ -4780,21 +4780,6 @@ URL:https://www.waxstat.com/boxes/2025-26-topps-nbl-chrome-basketball-hobby
  -box
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-topps-series-1-baseball-sports@card-release-calendar
-DTSTAMP:20261231T195308Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2026 Topps Series 1 Baseball
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2026-topps-series-1-baseball-retail-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2026-topps-series-1-baseball-retail-box
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-bowman-baseball-sports@card-release-calendar
 DTSTAMP:20261231T195308Z
 DTSTART:20270630T160000Z
@@ -4840,24 +4825,6 @@ CATEGORIES:SPORTS CARDS
 TRANSP:TRANSPARENT
 URL:https://www.waxstat.com/boxes/2026-bowman-s-best-university-football-br
  eaker-s-delight-box
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-topps-pro-debut-baseball-sports@card-release-calendar
-DTSTAMP:20261231T195308Z
-DTSTART:20270630T160000Z
-DTEND:20270630T170000Z
-SUMMARY:2026 Topps Pro Debut Baseball
-DESCRIPTION:Release date from waxstat.com. Time is a 9:00 AM PT placeholder
- \; verify the exact drop time before release.\nDrop link: https://www.waxst
- at.com/boxes/2026-topps-pro-debut-baseball-jumbo-8-box-case\nAlso sourced f
- rom: waxstat.com - https://www.waxstat.com/boxes/2026-topps-pro-debut-baseb
- all-hobby-box
-STATUS:TENTATIVE
-LOCATION:Online
-CATEGORIES:SPORTS CARDS
-TRANSP:TRANSPARENT
-URL:https://www.waxstat.com/boxes/2026-topps-pro-debut-baseball-jumbo-8-box
- -case
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-topps-chrome-update-series-baseball-sports@card-release-calendar
